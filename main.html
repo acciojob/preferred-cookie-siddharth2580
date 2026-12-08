@@ -12,14 +12,14 @@
     <form id="preference-form">
         <div>
             <label for="fontsize">Font Size:</label>
-            <!-- ID ko "fontsize" (sab small) kar diya gaya hai -->
             <input type="number" id="fontsize" value="16" min="8" max="72">
         </div>
         <div>
             <label for="fontColor">Font Color:</label>
             <input type="color" id="fontColor" value="#000000">
         </div>
-        <button type="button" id="set-preference">Save</button>
+        <!-- Yahan type="submit" aur value="Save" add kiya gaya hai -->
+        <button type="submit" value="Save" id="set-preference">Save</button>
     </form>
 
     <p id="sample-text">
