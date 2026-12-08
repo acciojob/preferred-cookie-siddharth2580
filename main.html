@@ -1,29 +1,38 @@
 <!DOCTYPE html>
-
-<html>
-  <head>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-
-  <body>
-    <!-- the entire body must be written by student -->
-    <form>
-      <label for="fontsize">Font Size:</label>
-      <input
-        type="number"
-        id="fontsize"
-        name="fontsize"
-        min="8"
-        max="72"
-        value="16"
-      />
-      <br />
-      <label for="fontcolor">Font Color:</label>
-      <input type="color" id="fontcolor" name="fontcolor" value="#000000" />
-      <br />
-      <input type="submit" value="Save" />
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customizable Font</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- The entire body must be written by student -->
+    <h1>Customize Your Font</h1>
+    
+    <form id="preference-form">
+        <div>
+            <label for="fontsize">Font Size:</label>
+            <select id="fontsize">
+                <option value="16px">16px</option>
+                <option value="18px">18px</option>
+                <option value="20px">20px</option>
+                <option value="22px">22px</option>
+                <option value="24px">24px</option>
+            </select>
+        </div>
+        <div>
+            <label for="fontcolor">Font Color:</label>
+            <input type="color" id="fontcolor" value="#000000">
+        </div>
+        <button type="button" id="set-preference">Set Preference</button>
     </form>
 
+    <p id="sample-text">
+        This is a sample text to demonstrate the customizable font preferences. 
+        You can change the font size and color using the form above.
+    </p>
+
     <script type="text/javascript" src="./script.js"></script>
-  </body>
+</body>
 </html>

@@ -1,9 +1,13 @@
+/* your css code here. If applicable. */
 :root {
-  --fontsize: 16px;
-  --fontcolor: #000000;
+    --font-size: 16px;
+    --font-color: #000000;
 }
 
-body {
-  font-size: var(--fontsize);
-  color: var(--fontcolor);
+#sample-text {
+    font-size: var(--font-size);
+    color: var(--font-color);
+    margin-top: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
 }
