@@ -11,13 +11,13 @@
     
     <form id="preference-form">
         <div>
-            <label for="fontsize">Font Size:</label>
-            <!-- Range attributes min="10" aur max="50" add kiye gaye hain -->
-            <input type="number" id="fontsize" value="16" min="10" max="50">
+            <label for="fontSize">Font Size:</label>
+            <!-- ID update ki: "fontsize" -> "fontSize", Range update ki: min 8, max 72 -->
+            <input type="number" id="fontSize" value="16" min="8" max="72">
         </div>
         <div>
             <label for="fontColor">Font Color:</label>
-            <!-- ID ko "fontcolor" se "fontColor" kar diya gaya hai (capital C) -->
+            <!-- ID update ki: "fontColor" (pehle se sahi thi, but confirm kar liya) -->
             <input type="color" id="fontColor" value="#000000">
         </div>
         <button type="button" id="set-preference">Save</button>

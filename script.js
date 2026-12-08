@@ -7,9 +7,9 @@ document.addEventListener("DOMContentLoaded", () => {
     // Apply Font Size on Load
     if (savedFontSize) {
         root.style.setProperty('--font-size', savedFontSize + 'px'); 
-        document.getElementById('fontsize').value = savedFontSize;
+        document.getElementById('fontSize').value = savedFontSize; // ID updated
     }
-    // Apply Font Color on Load (ID update kiya gaya hai)
+    // Apply Font Color on Load
     if (savedFontColor) {
         root.style.setProperty('--font-color', savedFontColor);
         document.getElementById('fontColor').value = savedFontColor; 
@@ -17,8 +17,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Save Button Event
     document.getElementById("set-preference").addEventListener("click", () => {
-        const selectedSize = document.getElementById("fontsize").value;
-        const selectedColor = document.getElementById("fontColor").value; // ID update kiya gaya hai
+        const selectedSize = document.getElementById("fontSize").value; // ID updated
+        const selectedColor = document.getElementById("fontColor").value; 
 
         setCookie("fontSize", selectedSize, 30);
         setCookie("fontColor", selectedColor, 30);
