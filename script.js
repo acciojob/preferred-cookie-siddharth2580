@@ -1,13 +1,14 @@
 // your JS code here. If required.
 document.addEventListener("DOMContentLoaded", () => {
-    const savedFontSize = getCookie("fontSize");
+    // Cookie ka naam "fontsize" kar diya gaya hai
+    const savedFontSize = getCookie("fontsize"); 
     const savedFontColor = getCookie("fontColor");
     const root = document.documentElement;
 
     // Apply Font Size on Load
     if (savedFontSize) {
         root.style.setProperty('--font-size', savedFontSize + 'px'); 
-        document.getElementById('fontSize').value = savedFontSize; // ID updated
+        document.getElementById('fontsize').value = savedFontSize; // ID updated
     }
     // Apply Font Color on Load
     if (savedFontColor) {
@@ -17,10 +18,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Save Button Event
     document.getElementById("set-preference").addEventListener("click", () => {
-        const selectedSize = document.getElementById("fontSize").value; // ID updated
+        const selectedSize = document.getElementById("fontsize").value; // ID updated
         const selectedColor = document.getElementById("fontColor").value; 
 
-        setCookie("fontSize", selectedSize, 30);
+        // Cookie save karte waqt bhi "fontsize" use karein
+        setCookie("fontsize", selectedSize, 30); 
         setCookie("fontColor", selectedColor, 30);
 
         root.style.setProperty('--font-size', selectedSize + 'px');
