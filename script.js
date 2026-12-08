@@ -1,7 +1,8 @@
 // your JS code here. If required.
 document.addEventListener("DOMContentLoaded", () => {
+    // Cookies padhte waqt bhi 'fontcolor' (small) use karein
     const savedFontSize = getCookie("fontsize"); 
-    const savedFontColor = getCookie("fontColor");
+    const savedFontColor = getCookie("fontcolor"); 
     const root = document.documentElement;
 
     // Apply Font Size on Load
@@ -9,21 +10,22 @@ document.addEventListener("DOMContentLoaded", () => {
         root.style.setProperty('--font-size', savedFontSize + 'px'); 
         document.getElementById('fontsize').value = savedFontSize; 
     }
+    
     // Apply Font Color on Load
     if (savedFontColor) {
         root.style.setProperty('--font-color', savedFontColor);
-        document.getElementById('fontColor').value = savedFontColor; 
+        document.getElementById('fontColor').value = savedFontColor; // HTML ID is still fontColor
     }
 
-    // Form Submit Event (Button click ki jagah submit event use karein)
+    // Form Submit Event
     document.getElementById("preference-form").addEventListener("submit", (e) => {
-        e.preventDefault(); // Page reload hone se rokne ke liye
+        e.preventDefault(); // Page reload rokne ke liye
 
         const selectedSize = document.getElementById("fontsize").value; 
-        const selectedColor = document.getElementById("fontColor").value; 
+        const selectedColor = document.getElementById("fontColor").value; // HTML ID
 
         setCookie("fontsize", selectedSize, 30); 
-        setCookie("fontColor", selectedColor, 30);
+        setCookie("fontcolor", selectedColor, 30); // Cookie name is 'fontcolor' (small)
 
         root.style.setProperty('--font-size', selectedSize + 'px');
         root.style.setProperty('--font-color', selectedColor);
