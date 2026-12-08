@@ -13,19 +13,15 @@
     <form id="preference-form">
         <div>
             <label for="fontsize">Font Size:</label>
-            <select id="fontsize">
-                <option value="16px">16px</option>
-                <option value="18px">18px</option>
-                <option value="20px">20px</option>
-                <option value="22px">22px</option>
-                <option value="24px">24px</option>
-            </select>
+            <!-- Yahan change kiya gaya hai: select ki jagah number input -->
+            <input type="number" id="fontsize" value="16" min="10" max="50">
         </div>
         <div>
             <label for="fontcolor">Font Color:</label>
             <input type="color" id="fontcolor" value="#000000">
         </div>
-        <button type="button" id="set-preference">Set Preference</button>
+        <!-- Yahan change kiya gaya hai: Button ka text "Save" kar diya gaya hai -->
+        <button type="button" id="set-preference">Save</button>
     </form>
 
     <p id="sample-text">

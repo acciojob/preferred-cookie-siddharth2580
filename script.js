@@ -6,7 +6,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const root = document.documentElement;
 
     if (savedFontSize) {
-        root.style.setProperty('--font-size', savedFontSize);
+        root.style.setProperty('--font-size', savedFontSize + 'px'); // px add kiya
         document.getElementById('fontsize').value = savedFontSize;
     }
     if (savedFontColor) {
@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
         setCookie("fontColor", selectedColor, 30);
 
         // Turant apply karein
-        root.style.setProperty('--font-size', selectedSize);
+        root.style.setProperty('--font-size', selectedSize + 'px'); // px add kiya
         root.style.setProperty('--font-color', selectedColor);
     });
 });
