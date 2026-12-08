@@ -1,35 +1,34 @@
 // your JS code here. If required.
 document.addEventListener("DOMContentLoaded", () => {
-    // 1. Page Load par cookies check karein aur apply karein
     const savedFontSize = getCookie("fontSize");
     const savedFontColor = getCookie("fontColor");
     const root = document.documentElement;
 
+    // Apply Font Size on Load
     if (savedFontSize) {
-        root.style.setProperty('--font-size', savedFontSize + 'px'); // px add kiya
+        root.style.setProperty('--font-size', savedFontSize + 'px'); 
         document.getElementById('fontsize').value = savedFontSize;
     }
+    // Apply Font Color on Load (ID update kiya gaya hai)
     if (savedFontColor) {
         root.style.setProperty('--font-color', savedFontColor);
-        document.getElementById('fontcolor').value = savedFontColor;
+        document.getElementById('fontColor').value = savedFontColor; 
     }
 
-    // 2. Button click event handle karein
+    // Save Button Event
     document.getElementById("set-preference").addEventListener("click", () => {
         const selectedSize = document.getElementById("fontsize").value;
-        const selectedColor = document.getElementById("fontcolor").value;
+        const selectedColor = document.getElementById("fontColor").value; // ID update kiya gaya hai
 
-        // Cookies mein save karein (30 days ke liye)
         setCookie("fontSize", selectedSize, 30);
         setCookie("fontColor", selectedColor, 30);
 
-        // Turant apply karein
-        root.style.setProperty('--font-size', selectedSize + 'px'); // px add kiya
+        root.style.setProperty('--font-size', selectedSize + 'px');
         root.style.setProperty('--font-color', selectedColor);
     });
 });
 
-// Helper function: Cookie set karne ke liye
+// Cookie Helper Functions
 function setCookie(name, value, days) {
     const date = new Date();
     date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
@@ -37,7 +36,6 @@ function setCookie(name, value, days) {
     document.cookie = name + "=" + value + ";" + expires + ";path=/";
 }
 
-// Helper function: Cookie get karne ke liye
 function getCookie(name) {
     const nameEQ = name + "=";
     const ca = document.cookie.split(';');

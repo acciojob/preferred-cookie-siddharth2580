@@ -7,20 +7,19 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- The entire body must be written by student -->
     <h1>Customize Your Font</h1>
     
     <form id="preference-form">
         <div>
             <label for="fontsize">Font Size:</label>
-            <!-- Yahan change kiya gaya hai: select ki jagah number input -->
+            <!-- Range attributes min="10" aur max="50" add kiye gaye hain -->
             <input type="number" id="fontsize" value="16" min="10" max="50">
         </div>
         <div>
-            <label for="fontcolor">Font Color:</label>
-            <input type="color" id="fontcolor" value="#000000">
+            <label for="fontColor">Font Color:</label>
+            <!-- ID ko "fontcolor" se "fontColor" kar diya gaya hai (capital C) -->
+            <input type="color" id="fontColor" value="#000000">
         </div>
-        <!-- Yahan change kiya gaya hai: Button ka text "Save" kar diya gaya hai -->
         <button type="button" id="set-preference">Save</button>
     </form>
 
